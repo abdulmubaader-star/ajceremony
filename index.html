@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luxury Ceremony</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    .video-bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      z-index: -1;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+
+    .fade-up {
+      animation: fadeUp 1.4s ease forwards;
+      opacity: 0;
+      transform: translateY(60px);
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .glow {
+      text-shadow:
+      0 0 10px rgba(255,255,255,0.6),
+      0 0 30px rgba(255,255,255,0.3);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- VIDEO -->
+  <video autoplay muted loop playsinline class="video-bg">
+    <source src="https://cdn.coverr.co/videos/coverr-luxury-hotel-1567840665257?download=1080p" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center justify-center text-center px-6">
+
+    <div class="fade-up">
+
+      <p class="uppercase tracking-[10px] text-sm mb-6 text-gray-300">
+        Welcome To
+      </p>
+
+      <h1 class="text-6xl md:text-8xl font-bold glow mb-6">
+        Jolana Ceremony
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-gray-200 text-lg leading-8">
+        A cinematic luxury experience crafted with modern animations,
+        elegant visuals, immersive storytelling and premium design.
+      </p>
+
+      <div class="mt-10 flex gap-5 justify-center flex-wrap">
+
+        <button class="glass px-8 py-4 rounded-full text-white hover:scale-105 transition">
+          Explore
+        </button>
+
+        <button class="border border-white/30 px-8 py-4 rounded-full hover:bg-white hover:text-black transition">
+          Contact
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SECTION -->
+  <section class="py-32 px-6">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+
+      <div class="glass rounded-3xl p-8 fade-up">
+        <h2 class="text-3xl font-bold mb-4">Luxury</h2>
+        <p class="text-gray-300">
+          Elegant premium UI inspired by cinematic modern websites.
+        </p>
+      </div>
+
+      <div class="glass rounded-3xl p-8 fade-up">
+        <h2 class="text-3xl font-bold mb-4">Animation</h2>
+        <p class="text-gray-300">
+          Smooth transitions and immersive visual interactions.
+        </p>
+      </div>
+
+      <div class="glass rounded-3xl p-8 fade-up">
+        <h2 class="text-3xl font-bold mb-4">Experience</h2>
+        <p class="text-gray-300">
+          Built for premium brands, events and digital storytelling.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
